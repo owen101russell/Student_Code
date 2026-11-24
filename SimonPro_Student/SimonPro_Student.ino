@@ -17,7 +17,7 @@
      Red        8          2
      Yellow     9          3
      Green     10          4
-     4th pad   11          5
+     Blue      11          5
 
      LEDs:    pin -> 220 ohm resistor -> LED long leg (+)
               LED short leg (-) -> GND
@@ -61,6 +61,8 @@
   1. Change the notes to your favourite tune.
   2. Change showTime so the game starts slower or faster.
   3. Two players: take turns. Who gets furthest?
+  4. Add the white LED on pin 12. Make it turn ON during
+     "Your turn!" and OFF while the pattern plays.
   ============================================================
 */
 
